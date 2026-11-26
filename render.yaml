@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: tu-mejor-precio
+    runtime: node
+    region: frankfurt
+    plan: free
+    buildCommand: npm install --prefix server && npm install --prefix client && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production

@@ -1,0 +1,17 @@
+{
+  "name": "tu-mejor-precio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Comparador de precios en tiempo real en supermercados cercanos con optimizador de lista de la compra",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "node server/index.js",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "build:cloud": "npm --prefix server install && npm --prefix client install && npm --prefix client run build",
+    "start": "node server/index.js"
+  }
+}
